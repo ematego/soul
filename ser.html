@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+      <script src="https://cdn.lordicon.com/lordicon.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+
+
+
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+  height: 100%;
+}
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100vw;
+  min-height: 100vh;
+  width: auto;
+  height: auto;
+  z-index: -1;
+  overflow: hidden;
+}
+.video-background video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 100vw;
+  min-height: 100vh;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  z-index: -1;
+}
+/* این برای جلوگیری از محو شدن محتوای صفحه روی ویدیو */
+.content-on-video {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  padding-top: 20vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ======= پایه ======= */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7rem 2rem;
+  z-index: 100;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+  text-align: center;
+  font-size: 2rem;
+  color: white;
+}
+
+/* ======= لوگو ======= */
+.logo {
+  color: #00ffff;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00ffff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ======= منو ======= */
+nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #00ffff;
+  transform: scale(1.1);
+}
+
+nav lord-icon {
+  width: 30px;
+  height: 30px;
+}
+
+/* ======= ریسپانسیو منو ======= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.6rem 1.2rem;
+    font-size: 1.5rem;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+    margin-top: 0.6rem;
+  }
+
+  .logo {
+    font-size: 1.6rem;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+    gap: 0.3rem;
+  }
+
+  nav lord-icon {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  nav a {
+    font-size: 0.8rem;
+  }
+
+  nav lord-icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Poppins', sans-serif;
+            
+        }
+
+        .services-section {
+            width: 100%;
+            padding: 6rem 3rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3rem;
+            
+            color: #fff;
+        }
+
+        .services-title {
+            text-align: center;
+            font-size: 3.5rem;
+            color: #00ffff;
+            margin-bottom: 2rem;
+            font-weight: bold;
+        }
+
+        .service-card {
+            
+            border-radius: 15px;
+            padding: 3rem;
+            width: 100%;
+            max-width: 350px;
+            color: white;
+            text-align: center;
+                        box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(0, 255, 255, 0.5);
+        }
+
+        .service-card i {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: #00ffff;
+            transition: color 0.3s ease;
+        }
+
+        .service-card h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #00ffff;
+        }
+
+        .service-card p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: #ccc;
+        }
+
+        .service-card .info {
+            margin-top: 1rem;
+            font-size: 1rem;
+            color: #bbb;
+        }
+
+        .service-card .highlight {
+            color: #00ffff;
+            font-weight: bold;
+        }
+
+        .service-card .learn-more {
+            margin-top: 1rem;
+            text-decoration: none;
+            color: #ff00ff;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .service-card .learn-more:hover {
+            color: #ffffff;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 3rem;
+        }
+
+        @media (max-width: 500px) {
+            .services-section {
+                padding: 3rem 1rem;
+            }
+
+            .service-card {
+                width: 100%;
+            }
+
+            .services-title {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+
+  
+  
+    <header>
+        <div class="logo">
+          <lord-icon
+            src="https://cdn.lordicon.com/lzgqzxrq.json"
+            trigger="loop"
+            colors="primary:#00ffff,secondary:#ffffff">
+          </lord-icon>
+          Space X90z 
+        </div>
+        <nav>
+          <a href="index.html">
+            <lord-icon src="https://cdn.lordicon.com/hjbsbdhw.json" trigger="loop" colors="primary:#ffffff,secondary:#00ffff"></lord-icon> Home
+          </a>
+          <a href="ser.html">
+            <lord-icon src="https://cdn.lordicon.com/qhviklyi.json" trigger="loop" colors="primary:#ffffff,secondary:#00ffff"></lord-icon> Services
+          </a>
+          <a href="about.HTML">
+            <lord-icon src="https://cdn.lordicon.com/eszyyflr.json" trigger="loop" colors="primary:#ffffff,secondary:#00ffff"></lord-icon> About Us
+          </a>
+          
+        </nav>
+      </header>
+    
+
+
+
+<div class="video-background">
+  <video autoplay muted loop playsinline>
+    <source src="img/WhatsApp Video 2025-07-27 at 12.31.22_99a32641.mp4" type="video/mp4" />
+  </video>
+</div>
+
+
+
+
+
+    <section class="services-section">
+        <h1 class="services-title"></h1>
+
+        <div class="container">
+            <!-- Web Design Service Card -->
+            <div class="service-card">
+                <i class="fas fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>We create modern, responsive, and optimized websites for all devices.</p>
+                <div class="info">
+                    <p>Our web design services ensure that your website is <span class="highlight">responsive</span> and <span class="highlight">optimized</span> for fast loading times, beautiful user interfaces, and a seamless experience across all platforms.</p>
+                    <p>We use the latest web technologies to create stunning designs that are user-friendly and visually appealing.</p>
+                </div>
+                <a href="#" class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Graphic Design Service Card -->
+            <div class="service-card">
+                <i class="fas fa-paint-brush"></i>
+                <h2>Graphic Design</h2>
+                <p>Creative and unique graphic designs for your brand.</p>
+                <div class="info">
+                    <p>We specialize in creating logos, brochures, posters, and other marketing materials that help your brand stand out. Our designs are tailored to <span class="highlight">express your brand’s identity</span> while capturing attention.</p>
+                    <p>Whether it’s digital or print design, our goal is to deliver artwork that is both stunning and effective.</p>
+                </div>
+                <a href="#" class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Digital Marketing Service Card -->
+            <div class="service-card">
+                <i class="fas fa-bullhorn"></i>
+                <h2>Digital Marketing</h2>
+                <p>We provide full-service digital marketing solutions to grow your business.</p>
+                <div class="info">
+                    <p>We help businesses reach their target audience through <span class="highlight">SEO</span>, <span class="highlight">social media marketing</span>, and <span class="highlight">PPC advertising</span>.</p>
+                    <p>With our strategies, we increase your visibility and drive more traffic to your website, converting leads into sales.</p>
+                </div>
+                <a href="#" class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Branding Service Card -->
+            <div class="service-card">
+                <i class="fas fa-pen"></i>
+                <h2>Branding</h2>
+                <p>Transform your brand’s identity with powerful design.</p>
+                <div class="info">
+                    <p>We work with you to create a brand identity that stands out. From logo creation to brand guidelines, we ensure your business has a consistent and memorable presence.</p>
+                    <p>Our branding services help position your company as a leader in your industry.</p>
+                </div>
+                <a href="#" class="learn-more">Learn More</a>
+            </div>
+            
+
+
+
+<div class="service-card">
+    <i class="fas fa-robot"></i> <!-- آیکون مناسب چت‌بات/اتوماسیون -->
+    <h2>AI Chatbot & Automation</h2>
+    <p>Enhance your business with intelligent automation and AI chatbots.</p>
+    <div class="info">
+        <p>Deploy AI-powered chatbots to handle customer interactions efficiently, provide instant responses, and automate repetitive tasks.</p>
+        <p>Increase engagement, save time, and improve your customer experience seamlessly with smart automation solutions.</p>
+    </div>
+    <a href="#" class="learn-more">Learn More</a>
+</div>
+
+<div class="service-card">
+    <i class="fas fa-box-open"></i> <!-- آیکون مناسب محصول/ای‌کامرس -->
+    <h2>AI-Powered E-commerce Product Design & Mockups</h2>
+    <p>Create professional product designs and mockups quickly using AI.</p>
+    <div class="info">
+        <p>Leverage AI tools to generate realistic product mockups and design variations for your e-commerce store.</p>
+        <p>Save time, reduce costs, and present visually compelling products that drive sales without manual design work.</p>
+    </div>
+    <a href="#" class="learn-more">Learn More</a>
+</div>
+
+
+
+<div class="service-card">
+    <i class="fas fa-box"></i> <!-- تغییر آیکون از قلم به جعبه/Brand Kit -->
+    <h2>Brand Kit</h2>
+    <p>Get a complete set of brand assets for your business.</p>
+    <div class="info">
+        <p>We provide a full brand kit including logos, color palettes, typography, and visual guidelines, so your business maintains a professional and consistent identity.</p>
+        <p>Our brand kits make it easy to present your company as polished and recognizable across all platforms.</p>
+    </div>
+    <a href="#" class="learn-more">Learn More</a>
+</div>
+
+            
+
+<div class="service-card">
+    <i class="fas fa-video"></i> <!-- آیکون مناسب ویدیو -->
+    <h2>Professional Short Videos for Your Brand – Made Online with AI</h2>
+    <p>Create engaging short videos for your brand effortlessly.</p>
+    <div class="info">
+        <p>Produce high-quality, professional short videos online using AI-powered tools. Perfect for social media, promotions, and marketing campaigns.</p>
+        <p>These videos are designed to capture attention and boost your brand’s visibility without the need for complex software or editing skills.</p>
+    </div>
+    <a href="#" class="learn-more">Learn More</a>
+</div>
+
+
+
+
+<div class="service-card">
+    <i class="fas fa-pen-nib"></i>
+    <h2>Website Copywriting</h2>
+    <p>We craft persuasive, SEO-optimized website content tailored to your brand voice.</p>
+    <div class="info">
+        <p>Our team delivers high-impact <span class="highlight">homepage text</span>, <span class="highlight">service descriptions</span>, and <span class="highlight">landing page copy</span> that convert visitors into customers.</p>
+        <p>With compelling storytelling and keyword-rich content, we ensure your site ranks well and builds trust instantly.</p>
+    </div>
+    <a href="#" class="learn-more">Learn More</a>
+</div>
+        </div>
+    </section>
+
+</body>
+</html>
